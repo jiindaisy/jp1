@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 활용 소상공인 성장지원사업 요약본</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#1a1a2e;--ink2:#3d3d5c;--ink3:#7c7c9a;
+  --bg:#f4f4f8;--bg2:#ededf5;--white:#fff;
+  --bd:#e2e2ee;--bd2:#cccce0;
+  --p1:#2563eb;--p1bg:#eff6ff;--p1bd:#bfdbfe;
+  --p2:#0f766e;--p2bg:#f0fdfa;--p2bd:#99f6e4;
+  --acc:#b45309;--accbg:#fffbeb;--accbd:#fcd34d;
+  --red:#be185d;--redbg:#fce7f3;
+  --r-md:8px;--r-lg:12px
+}
+body{font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:var(--bg);color:var(--ink);font-size:13px;line-height:1.55}
+.wrap{padding:12px;max-width:640px;margin:0 auto}
+.hd{background:linear-gradient(135deg,var(--bg2),#fff);border:0.5px solid var(--bd);border-radius:var(--r-lg);padding:16px;margin-bottom:16px}
+.hd-top{font-size:10px;color:var(--ink3);margin-bottom:4px;letter-spacing:.03em}
+.hd h1{font-size:18px;font-weight:700;margin-bottom:8px;line-height:1.35}
+.summary{font-size:11px;color:var(--ink2);margin-bottom:10px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{background:var(--white);border:0.5px solid var(--bd2);border-radius:20px;padding:3px 10px;font-size:10px;color:var(--ink2)}
+.chip b{color:var(--ink);font-weight:700}
+.sl{font-size:9px;font-weight:700;color:var(--ink3);letter-spacing:.08em;text-transform:uppercase;margin:18px 0 8px;display:flex;align-items:center;gap:8px}
+.sl::after{content:'';flex:1;height:0.5px;background:var(--bd)}
+.pbadge{display:inline-block;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;margin-bottom:6px}
+.p1b{background:var(--p1bg);color:var(--p1);border:0.5px solid var(--p1bd)}
+.p2b{background:var(--p2bg);color:var(--p2);border:0.5px solid var(--p2bd)}
+.pbox{border:0.5px solid var(--bd);border-radius:var(--r-lg);padding:12px;background:var(--white);margin-bottom:6px}
+.pbox h3{font-size:13px;font-weight:700;margin-bottom:2px}.p1h{color:var(--p1)}.p2h{color:var(--p2)}
+.psub{font-size:10px;color:var(--ink2);margin-bottom:8px}
+.psteps{list-style:none;display:flex;flex-direction:column;gap:3px}
+.psteps li{font-size:11px;padding:5px 8px;border-radius:6px;display:flex;align-items:center;gap:6px}
+.p1-li{background:var(--p1bg)}.p2-li{background:var(--p2bg)}
+.sn{font-size:9px;font-weight:700;width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}.sn1{background:var(--p1);color:#fff}.sn2{background:var(--p2);color:#fff}
+.arr{text-align:center;padding:4px 0}.arr span{background:var(--accbg);border:0.5px solid var(--accbd);border-radius:20px;padding:3px 14px;font-size:11px;font-weight:700;color:var(--acc);display:inline-block}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:6px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.card{background:var(--white);border:0.5px solid var(--bd);border-radius:var(--r-lg);padding:10px 12px}.card h4{font-size:11px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:5px}.dot{width:6px;height:6px;border-radius:50%;display:inline-block;flex-shrink:0}
+.card ul{list-style:none}.card ul li{font-size:11px;color:var(--ink2);padding-left:8px;position:relative;line-height:1.6}.card ul li::before{content:'·';position:absolute;left:0}
+.note{background:var(--accbg);border-left:2px solid var(--accbd);padding:7px 10px;font-size:10px;color:var(--acc);margin-top:6px;border-radius:0 6px 6px 0;line-height:1.5}
+.ocat{font-size:10px;font-weight:700;color:var(--p2);margin-bottom:4px}.ol{list-style:none}.ol li{font-size:10px;color:var(--ink2);padding-left:8px;position:relative;line-height:1.5}.ol li::before{content:'·';position:absolute;left:0;color:var(--p2)}
+.bcrd{background:var(--white);border:0.5px solid var(--bd);border-top:2px solid var(--accbd);border-radius:var(--r-lg);padding:10px 12px}.bcrd .bt{font-size:10px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.kpri{background:var(--p2bg);border:0.5px solid var(--p2bd);border-radius:var(--r-lg);padding:12px 14px;display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;gap:10px}.kpri .kl{font-size:11px;font-weight:700;color:var(--p2)}.kpri .kn2{font-size:10px;color:var(--p2);opacity:.78;margin-top:1px}.kpri .kv{font-size:24px;font-weight:800;color:var(--p2);white-space:nowrap}
+.kg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.kc{background:var(--bg2);border-radius:var(--r-md);padding:10px 8px;text-align:center}.ktag{display:inline-block;font-size:9px;font-weight:700;padding:1px 6px;border-radius:20px;margin-bottom:3px}.t-core{background:var(--redbg);color:var(--red)}.t-ops{background:var(--bd);color:var(--ink3)}.knum{font-size:18px;font-weight:800;color:var(--ink);line-height:1}.kdesc{font-size:10px;color:var(--ink2);margin-top:2px;line-height:1.3}
+.select{border:0.5px solid var(--bd);border-radius:var(--r-lg);overflow:hidden;background:var(--white)}.sr{display:grid;grid-template-columns:1fr 44px;border-bottom:0.5px solid var(--bd)}.sr:last-child{border-bottom:none}.sc{padding:7px 10px;font-size:10px;color:var(--ink2);border-right:0.5px solid var(--bd)}.sc:last-child{border-right:none;text-align:right;font-weight:800;color:var(--p2)}.sr.th .sc{background:var(--bg2);font-size:9px;font-weight:700;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em}
+.bw{background:var(--white);border:0.5px solid var(--bd);border-radius:var(--r-lg);overflow:hidden}.br{display:grid;grid-template-columns:1fr 95px 32px;align-items:center;padding:7px 12px;border-bottom:0.5px solid var(--bd);gap:6px}.br:last-child{border-bottom:none}.br.bh{background:var(--bg2);font-size:9px;font-weight:700;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em}.br.bt2{background:var(--bg2)}.br.bt2 .bn{font-weight:800;color:var(--ink)}.br.bt2 .ba{font-weight:800;color:var(--p2)}.bn{font-size:11px;color:var(--ink)}.ba{font-size:11px;color:var(--ink2);text-align:right}.bp{font-size:10px;color:var(--ink3);text-align:right}
+.ft{text-align:center;padding:14px;font-size:9px;color:var(--ink3);border-top:0.5px solid var(--bd);margin-top:20px}
+@media(max-width:520px){.g2,.g3,.kg{grid-template-columns:1fr}.br{grid-template-columns:1fr 88px 30px}.kpri{align-items:flex-start;flex-direction:column}.kpri .kv{font-size:28px}.wrap{padding:10px}.hd h1{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hd">
+  <div class="hd-top">사회연대은행 × JPMorganChase</div>
+  <h1>AI 활용 소상공인 성장지원사업</h1>
+  <p class="summary">AI 교육에 그치지 않고, 소상공인이 실제 사업 운영·마케팅·판매에 AI를 적용하도록 돕는 <b>18개월 성장지원 프로그램</b>입니다.</p>
+  <div class="chips">
+    <span class="chip">총사업비 <b>10억 원</b></span>
+    <span class="chip">기간 <b>18개월</b></span>
+    <span class="chip">대상 <b>200개소 → 150개소</b></span>
+    <span class="chip">우수기업 <b>50개소 사업화</b></span>
+  </div>
+</div>
+
+<div class="sl">운영 구조</div>
+<div class="pbox">
+  <div class="pbadge p1b">Phase 1 · 6개월 · 200개소</div>
+  <h3 class="p1h">AI 역량강화 교육</h3>
+  <p class="psub">온라인·라이브·녹화 강의와 실습 과제 운영</p>
+  <ul class="psteps">
+    <li class="p1-li"><span class="sn sn1">1</span>생성형 AI 활용: ChatGPT·Gemini·Claude 등</li>
+    <li class="p1-li"><span class="sn sn1">2</span>실무 활용: 마케팅·콘텐츠·고객관리·업무자동화</li>
+    <li class="p1-li"><span class="sn sn1">3</span>업종 특화: 외식·제조·서비스·온라인 판매</li>
+  </ul>
+</div>
+<div class="arr"><span>↓ 교육 참여도와 AI 활용 가능성 등을 종합 검토해 150개소 선발</span></div>
+<div class="pbox" style="margin-top:6px">
+  <div class="pbadge p2b">Phase 2 · 12개월 · 150개소</div>
+  <h3 class="p2h">AI 기반 심화 성장 지원</h3>
+  <p class="psub">진단부터 결과물 제작, 사업화, 성과관리, 인증까지 연계</p>
+  <ul class="psteps">
+    <li class="p2-li"><span class="sn sn2">2</span>AI 성장진단 및 기업별 성장 로드맵 수립</li>
+    <li class="p2-li"><span class="sn sn2">3</span>1:1 AI 활용 컨설팅 기업당 3~4회</li>
+    <li class="p2-li"><span class="sn sn2">4</span>AI 활용 결과물 제작 지원</li>
+    <li class="p2-li"><span class="sn sn2">5</span>성과 우수기업 50개소 사업화 지원</li>
+    <li class="p2-li"><span class="sn sn2">6</span>성과관리 및 AI 활용 인증</li>
+  </ul>
+</div>
+
+<div class="sl">지원 대상</div>
+<div class="g2">
+  <div class="card"><h4><span class="dot" style="background:var(--p1)"></span>성장단계</h4><ul><li>이미 매출이 발생한 기업</li><li>고객 확대가 필요한 기업</li><li>온라인 채널 고도화가 필요한 기업</li></ul></div>
+  <div class="card"><h4><span class="dot" style="background:var(--p2)"></span>안정화단계</h4><ul><li>지속가능성 확보가 필요한 기업</li><li>수익성·운영체계 개선이 필요한 기업</li><li>디지털 전환 의지가 있는 기업</li></ul></div>
+</div>
+<div class="note">사회적기업·소셜벤처·협동조합 등 사회적경제 기업도 소상공인 요건을 충족하면 참여할 수 있습니다.</div>
+
+<div class="sl">AI 활용 결과물</div>
+<div class="g2">
+  <div class="card"><div class="ocat">마케팅</div><ul class="ol"><li>SNS·블로그 콘텐츠 세트</li><li>광고 문구 / 상세페이지</li></ul></div>
+  <div class="card"><div class="ocat">고객관리</div><ul class="ol"><li>고객응대 FAQ</li><li>응대 매뉴얼 / 상담 스크립트</li></ul></div>
+  <div class="card"><div class="ocat">운영관리</div><ul class="ol"><li>업무매뉴얼</li><li>회의록·보고서 자동화 템플릿</li></ul></div>
+  <div class="card"><div class="ocat">판매·데이터</div><ul class="ol"><li>상품소개서 / 제안서</li><li>매출·고객·재고관리 템플릿</li></ul></div>
+</div>
+<div class="note">단순 교육 수료나 프롬프트 작성은 불인정합니다. 실제 사업에 활용 가능하고 종료 후에도 자체 사용 가능한 결과물만 인정합니다.</div>
+
+<div class="sl">사업화 지원</div>
+<div class="g2">
+  <div class="bcrd"><div class="bt">온라인 판매채널 고도화</div><ul class="ol"><li>스마트스토어·오픈마켓</li><li>자사몰·상세페이지 개선</li></ul></div>
+  <div class="bcrd"><div class="bt">라이브커머스</div><ul class="ol"><li>방송 기획</li><li>판매 방송 운영</li></ul></div>
+  <div class="bcrd"><div class="bt">크라우드펀딩</div><ul class="ol"><li>펀딩 기획·스토리 제작</li><li>캠페인 운영</li></ul></div>
+  <div class="bcrd"><div class="bt">홍보마케팅</div><ul class="ol"><li>SNS 마케팅</li><li>콘텐츠·광고 소재 제작</li></ul></div>
+</div>
+
+<div class="sl">목표 KPI</div>
+<div class="kpri">
+  <div><div class="kl">대표 KPI · 온라인 매출 성장률 평균</div><div class="kn2">Phase 2 참여기업 중심, 온라인 매출 변화 측정</div></div>
+  <div class="kv">25%</div>
+</div>
+<div class="kg">
+  <div class="kc"><div class="ktag t-core">핵심</div><div class="knum">50%</div><div class="kdesc">실제 변화 기업 비율<br><span style="font-size:9px;opacity:.7">매출 또는 온라인매출 증가</span></div></div>
+  <div class="kc"><div class="ktag t-core">핵심</div><div class="knum">80%</div><div class="kdesc">사업 유지율</div></div>
+  <div class="kc"><div class="ktag t-core">핵심</div><div class="knum">70%</div><div class="kdesc">AI 실제 활용률</div></div>
+  <div class="kc"><div class="ktag t-ops">운영</div><div class="knum">100%</div><div class="kdesc">AI 결과물 보유율</div></div>
+  <div class="kc"><div class="ktag t-ops">운영</div><div class="knum">90%</div><div class="kdesc">교육 이수율</div></div>
+  <div class="kc"><div class="ktag t-ops">운영</div><div class="knum">4.5+</div><div class="kdesc">만족도<br><span style="font-size:9px;opacity:.7">5점 척도</span></div></div>
+</div>
+
+<div class="sl">성과관리 및 인증</div>
+<div class="g2">
+  <div class="card"><h4><span class="dot" style="background:var(--p2)"></span>성과관리</h4><ul><li>분기별 점검 및 재진단</li><li>AI 활용 빈도·매출 변화 관리</li><li>업무시간 절감, 사업 유지 여부 확인</li></ul></div>
+  <div class="card"><h4><span class="dot" style="background:var(--acc)"></span>AI 활용 인증</h4><ul><li>AI 활용기업: 결과물 제작 완료</li><li>AI 우수활용기업: 실제 활용 및 성과 확인</li><li>우수사례 홍보·사례집 수록</li></ul></div>
+</div>
+
+<div class="sl">자금정보 제공</div>
+<div class="card"><ul><li>희망기업 대상 무이자대출, 정책자금, 사회적금융, 보증제도 정보 제공</li><li>직접 자금지원이 아니라 정보 제공 및 상담 지원 방식으로 운영</li></ul></div>
+
+<div class="sl">소요 예산</div>
+<div class="bw">
+  <div class="br bh"><div>구분</div><div style="text-align:right">금액(원)</div><div style="text-align:right">비율</div></div>
+  <div class="br"><div class="bn">AI 성장진단 및 선발</div><div class="ba">50,000,000</div><div class="bp">5%</div></div>
+  <div class="br"><div class="bn">AI 교육</div><div class="ba">150,000,000</div><div class="bp">15%</div></div>
+  <div class="br"><div class="bn">AI 활용 컨설팅</div><div class="ba">450,000,000</div><div class="bp">45%</div></div>
+  <div class="br"><div class="bn">AI 결과물 제작 지원</div><div class="ba">100,000,000</div><div class="bp">10%</div></div>
+  <div class="br"><div class="bn">사업화 지원</div><div class="ba">170,000,000</div><div class="bp">17%</div></div>
+  <div class="br"><div class="bn">성과관리 및 인증</div><div class="ba">50,000,000</div><div class="bp">5%</div></div>
+  <div class="br"><div class="bn">운영 및 홍보</div><div class="ba">30,000,000</div><div class="bp">3%</div></div>
+  <div class="br bt2"><div class="bn">합계</div><div class="ba">1,000,000,000</div><div class="bp">100%</div></div>
+</div>
+<div class="note">운영 및 홍보 항목에는 모집·성과홍보와 생태계 파트너십 자문위원회 운영이 포함됩니다.</div>
+
+<div class="ft">사회연대은행 · AI 활용 소상공인 성장지원사업 요약본</div>
+</div>
+</body>
+</html>
